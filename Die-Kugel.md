@@ -6,6 +6,8 @@ Die Kugel ist deine kleine Begleiterin auf dem Desktop. Sie trägt das Gesicht d
 
 **Aus dem Terminal:** Klick oben auf den Knopf mit den zwei Strichen neben „—“. Das Terminal verwandelt sich in die Kugel. Mit einem **Doppelklick** auf die Kugel ist es wieder da.
 
+**Aus dem Desktop-Fenster:** Dort sitzt derselbe Knopf. Der Doppelklick holt dann dieses Fenster zurück.
+
 Ist kein Terminal offen, schwebt sie von selbst auf dem Desktop, solange [[Die Wache]] läuft.
 
 ## Mit ihr reden
