@@ -24,7 +24,7 @@ Oder sag der KI, was du möchtest. Dann schreibt sie den Prompt für dich.
 
 ## 📁 Wohin mit den Dateien?
 
-Im Programmordner liegt `KI-Modelle`. Jedes Modell bekommt einen eigenen Ordner:
+Im Programmordner liegt `KI-Modelle`. NemiCLI legt für jede Modellfamilie einen eigenen Ordner an:
 
 ```
 KI-Modelle/KI-Bild/BildgenKI/
@@ -32,12 +32,13 @@ KI-Modelle/KI-Bild/BildgenKI/
 │  ├─ <modell>.safetensors
 │  ├─ text_encoders/
 │  ├─ vae/
-│  └─ tokenizer/
-└─ ZImageTurbo/
-   └─ <modell>.safetensors
+│  ├─ tokenizer/
+│  └─ krea2lora/        deine LoRAs für Krea 2
+├─ Z-Image/
+└─ FLUX.1/ · Qwen-Image/ · Chroma/ · SDXL/ …
 ```
 
-Den Text-Encoder und die VAE können sich mehrere Modelle teilen. Welche Datei wohin gehört, steht in der `Anleitung.txt` im selben Ordner.
+Den Text-Encoder und die VAE können sich mehrere Modelle teilen. Welche Datei wohin gehört, steht in der `LIES-MICH.txt` im jeweiligen Ordner. Was zusammenpasst, zeigt `/control` → **LoRAs** → **Was passt?**
 
 ## ✍️ Bessere Prompts
 
@@ -57,6 +58,15 @@ Der Gegen-Prompt wirkt erst mit CFG über 1 und braucht dann doppelt so lange.
 ## 🖼️ Die Bild-Werkstatt
 
 `/pic` öffnet ein Fenster mit allen Reglern, deiner Galerie und dem LoRA-Training.
+
+**Eine eigene LoRA in vier Schritten:**
+
+1. Reiter **📸 LoRA-Bilder** öffnen und frei beschreiben, was die LoRA lernen soll.
+2. Bilder malen lassen. Die KI plant wechselnde Ansichten.
+3. Schlechte Bilder mit einem Klick herausnehmen.
+4. **Damit trainieren** anklicken.
+
+Malt schon ein anderes NemiCLI-Fenster, wartet das nächste, bis es dran ist. Das schont den Arbeitsspeicher.
 
 ## 🏷️ Kennzeichnung und Regeln
 
