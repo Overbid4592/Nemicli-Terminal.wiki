@@ -11,7 +11,7 @@ Das Zertifikat ist selbst erstellt, deshalb kennt Windows es nicht. Lade das Set
 Get-FileHash .\PublicNemiCLI-Setup-<Version>.exe -Algorithm SHA256
 ```
 
-Statt `<Version>` trägst du die Nummer ein, zum Beispiel `11.42`. Der Wert muss zu dem im Release passen. Groß- und Kleinschreibung ist dabei egal. Passt er nicht, starte die Datei bitte nicht.
+Statt `<Version>` trägst du die Nummer ein, zum Beispiel `11.63`. Der Wert muss zu dem im Release passen. Groß- und Kleinschreibung ist dabei egal. Passt er nicht, starte die Datei bitte nicht.
 
 **Wie aktualisiere ich?**
 Lade das neue Setup und starte es. Deine Daten bleiben erhalten.
